@@ -1,0 +1,36 @@
+[project]
+name = "revenue-mind"
+version = "1.0.0"
+description = "AI-Driven Sales Analytics Dashboard"
+authors = [
+    {name = "Nikhil Mishra", email = "nikhilkmishra9@gmail.com"},
+]
+dependencies = [
+    "streamlit",
+    "pandas",
+    "numpy",
+    "plotly",
+    "google-generativeai",
+    "prophet",
+    "watchdog",
+]
+requires-python = ">=3.10"
+
+[project.optional-dependencies]
+dev = [
+    "pytest",
+]
+
+[build-system]
+requires = ["setuptools>=61.0"]
+build-backend = "setuptools.build_meta"
+
+[tool.pytest.ini_options]
+minversion = "6.0"
+addopts = "-ra -q"
+testpaths = [
+    "tests",
+]
+pythonpath = [
+    ".",
+]
